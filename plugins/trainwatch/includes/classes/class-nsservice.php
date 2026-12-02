@@ -5,7 +5,7 @@
  * @package MyPlugin
  */
 
-namespace MyPlugin\Includes;
+namespace MyPlugin\Includes\classes;
 
 /**
  * Provides functionality for making API calls to the NS api. Note that the NS_API_TOKEN env must be set for this to
