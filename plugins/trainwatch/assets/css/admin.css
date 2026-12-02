@@ -1,0 +1,8 @@
+.trainwatch-admin-form {
+	display: flex;
+	gap: 1vw;
+}
+
+.trainwatch-title {
+	font: 1.5rem "Lucida Grande", Helvetica, Arial, sans-serif;
+}
