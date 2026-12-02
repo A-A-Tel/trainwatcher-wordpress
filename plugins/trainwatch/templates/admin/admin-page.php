@@ -4,7 +4,6 @@
  *
  * @package trainwatch
  */
-
 ?>
 
 <div>
