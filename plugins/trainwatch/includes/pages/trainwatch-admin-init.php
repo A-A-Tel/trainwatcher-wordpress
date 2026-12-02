@@ -13,7 +13,7 @@ add_action( 'admin_init', 'trainwatch_admin_init' );
  * @return void
  */
 function trainwatch_admin_init(): void {
-	if ( ! isset( $_POST['train_watch_save'] ) ) {
+	if ( ! isset( $_POST['train_watch_save'] ) || ! current_user_can( 'manage_options' ) ) {
 		return;
 	}
 	check_admin_referer( 'trainwatch-admin-page' );
