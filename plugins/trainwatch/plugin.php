@@ -21,4 +21,4 @@ if ( ! defined( 'TRAINWATCH_DIR' ) ) {
 	define( 'TRAINWATCH_DIR', plugin_dir_path( __FILE__ ) );
 }
 
-require_once plugin_dir_path( __FILE__ ) . 'includes/pages/trainwatch-admin-page.php';
+require_once TRAINWATCH_DIR . 'includes/pages/trainwatch-admin-page.php';

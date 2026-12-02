@@ -5,14 +5,14 @@
  * @package trainwatch
  */
 
-add_action( 'admin_menu', 'load_admin_page' );
+add_action( 'admin_menu', 'trainwatch_load_admin_page' );
 
 /**
  * Set up the admin page hooks
  *
  * @return void
  */
-function load_admin_page(): void {
+function trainwatch_load_admin_page(): void {
 	$hook_suffix = add_menu_page(
 		'Train Watch Settings',
 		'API Setup',
@@ -34,7 +34,7 @@ function load_admin_page_html(): void {
 		return;
 	}
 
-	$template_path = TRAINWATCH_DIR . 'templates/admin/admin_page.html';
+	$template_path = TRAINWATCH_DIR . 'templates/admin/admin-page.php';
 
 	if ( file_exists( $template_path ) ) {
 		require $template_path;
